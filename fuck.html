@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Message</title>
+    <style>
+        body {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+            background-color: #1a1a1a;
+            color: #ffffff;
+            font-family: 'Arial', sans-serif;
+            overflow: hidden;
+        }
+
+        h1 {
+            font-size: 10vw;
+            font-weight: bold;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            cursor: default;
+            transition: transform 0.1s ease-in-out;
+        }
+    </style>
+</head>
+<body>
+
+    <h1 id="message">Fuck you</h1>
+
+    <script>
+        // Optional: A little script to make the text react to the mouse
+        const message = document.getElementById('message');
+
+        document.addEventListener('mousemove', (e) => {
+            const x = (e.clientX / window.innerWidth) - 0.5;
+            const y = (e.clientY / window.innerHeight) - 0.5;
+            
+            message.style.transform = `translate(${x * 20}px, ${y * 20}px) rotate(${x * 5}deg)`;
+        });
+    </script>
+
+</body>
+</html>
